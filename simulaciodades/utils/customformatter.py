@@ -28,8 +28,8 @@ class CustomFormatter(logging.Formatter):
 	format = "%(name)s-%(levelname)s:l%(lineno)d - %(message)s"
 
 	FORMATS = {
-		logging.DEBUG: yellow + format + reset,
-		logging.INFO: bold + blue + format + reset,
+		logging.DEBUG: cyan + format + reset,
+		logging.INFO: green + blue + format + reset,
 		logging.WARNING: yellow + format + reset,
 		logging.ERROR: red + format + reset,
 		logging.CRITICAL: bold_red + format + reset
